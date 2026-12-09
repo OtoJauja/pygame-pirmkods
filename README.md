@@ -1,5 +1,5 @@
 # Pygame pirmkods skolēniem
-Pygame projekta spēles pirmkods
+Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 
 ## Autors un variants
 - **Autors: Oto Jauja**
