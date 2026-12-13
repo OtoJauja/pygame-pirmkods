@@ -5,6 +5,8 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 - **Autors: Oto Jauja**
 ## Plānotie uzlabojumi
 - TODO: Ievietot spēlētāja sprite
+## Licence
+- TODO: 2 teikumos pamato licences izvēli kāpēc savam projektam izvēlējies tieši šo licenci (ko citi ar tavu kodu drīkst darīt).
 
 ## Kā palaist?
 - **Nokopēt šīs repozitorijas HTTPS saiti**
