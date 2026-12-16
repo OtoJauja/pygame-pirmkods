@@ -15,7 +15,7 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 - Nospiest  Ctrl+Shift+p
 - Ierakstīt Git Clone
 - Iekopēt HTTPS saiti un izvēlēties vietu, kur galbāt repozitoriju
-- Instalē Pygame ar 'pyhon -m pip install pygame'
+- Instalē Pygame ar **pyhon -m pip install pygame**
 - Spied play!
 - Apēd keksu!
 
