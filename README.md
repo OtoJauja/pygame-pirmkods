@@ -9,11 +9,15 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 - TODO: 2 teikumos pamato licences izvēli kāpēc savam projektam izvēlējies tieši šo licenci (ko citi ar tavu kodu drīkst darīt).
 
 ## Kā palaist?
-- **Nokopēt šīs repozitorijas HTTPS saiti**
-- **Atvērt VSCode**
-- **Nospiest  Ctrl+Shift+p**
-- **Ierakstīt Git Clone**
-- **Iekopēt HTTPS saiti un izvēlēties vietu, kur galbāt repozitoriju**
+- Pārliecinies, ka tev ir instalēts Git uz sistēmas
+- Nokopēt šīs repozitorijas HTTPS saiti
+- Atvērt VSCode
+- Nospiest  Ctrl+Shift+p
+- Ierakstīt Git Clone
+- Iekopēt HTTPS saiti un izvēlēties vietu, kur galbāt repozitoriju
+- Instalē Pygame ar 'pyhon -m pip install pygame'
+- Spied play!
+- Apēd keksu!
 
 ## MI izmantošana
 - TODO: Kā lietoji MI, lai pilnveidotu spēli
