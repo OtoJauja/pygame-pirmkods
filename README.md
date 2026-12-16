@@ -14,3 +14,6 @@ Pygame projekta spēles pirmkods sastāv no pygame pamata funkcijām.
 - **Nospiest  Ctrl+Shift+p**
 - **Ierakstīt Git Clone**
 - **Iekopēt HTTPS saiti un izvēlēties vietu, kur galbāt repozitoriju**
+
+## MI izmantošana
+- TODO: Kā lietoji MI, lai pilnveidotu spēli
